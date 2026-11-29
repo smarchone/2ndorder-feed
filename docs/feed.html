@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Last feed</title>
+<style>
+:root{--bg:#fdfdfc;--ink:#1a1a1a;--mute:#8a8a85;--faint:#c9c9c4;--hover:#f3f3f1;--accent:#5b67c9}
+@media(prefers-color-scheme:dark){:root{--bg:#141414;--ink:#ececea;--mute:#8d8d88;--faint:#4a4a47;--hover:#1e1e1e;--accent:#aab4ff}}
+*{box-sizing:border-box}
+html{scrollbar-width:none}html::-webkit-scrollbar{display:none}
+body{margin:0;background:var(--bg);color:var(--ink);font:14.4px/1.55 -apple-system,BlinkMacSystemFont,"Inter",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+main{max-width:620px;margin:0 auto;padding:72px 24px 120px}
+h1{font-size:19.8px;font-weight:600;margin:0;letter-spacing:-.01em}
+.sub{color:var(--mute);margin:4px 0 0}
+h2{font-size:11.7px;font-weight:500;color:var(--mute);margin:48px 0 10px}h2 .c{color:var(--faint);margin-left:4px}
+a{color:inherit;text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:3px}
+ul{list-style:none;margin:0;padding:0}
+.new li{display:flex;gap:14px;align-items:baseline;margin:8px 0}
+.d,.t{color:var(--mute);font-size:12.6px;font-variant-numeric:tabular-nums}.new .d{flex:0 0 40px;color:var(--accent)}.t.hot{color:var(--accent)}
+.it{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ps li{margin:0 0 4px}
+.ps summary,.ps .row{list-style:none;padding:7px 10px;margin:0 -10px;border-radius:8px}.ps summary{cursor:pointer}
+.ps summary::-webkit-details-marker{display:none}.ps summary:hover{background:var(--hover)}
+.ps details[open] summary .s{white-space:normal}.ps details[open] summary .n{color:var(--accent)}
+.ps details[open]{background:var(--hover);border-radius:10px;margin:6px -10px 10px;padding:0 10px}
+.ps details[open] summary{margin:0 -10px;background:none}
+.b{padding:0 0 14px;font-size:13.5px}
+.b .ab{margin:4px 0 12px;line-height:1.6}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}
+.tag{font-size:11.7px;color:var(--accent);background:color-mix(in srgb,var(--accent) 12%,transparent);padding:2px 8px;border-radius:999px}
+.lbl{font-size:10.8px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin:14px 0 6px}
+.b .new li{margin:5px 0;font-size:12.6px}
+.nb{margin:0;padding-left:0}.nb li{color:var(--ink);opacity:.85;font-size:12.6px;margin:4px 0;padding-left:14px;position:relative}
+.nb li::before{content:"–";position:absolute;left:0;color:var(--accent)}
+.so{font-size:12.6px;margin:14px 0 0;padding-top:10px;border-top:1px solid color-mix(in srgb,var(--mute) 20%,transparent)}.so a{color:var(--accent);border-bottom:1px solid color-mix(in srgb,var(--accent) 35%,transparent)}.so a:hover{text-decoration:none;border-color:var(--accent)}.r{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.s{color:var(--mute);font-size:12.6px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.l{color:var(--mute)}
+section.lab{display:none}section.lab.on{display:block}
+.others{color:var(--mute);font-size:12.6px}.others li{margin:0 0 12px}.others li .n{color:var(--ink)}
+nav{position:fixed;top:72px;left:calc(50% - 310px - 190px);width:150px;display:flex;flex-direction:column;gap:2px;font-size:12.6px}
+nav a{display:flex;justify-content:space-between;padding:4px 10px;border-radius:6px;color:var(--mute)}
+nav a:hover{text-decoration:none;color:var(--ink);background:var(--hover)}
+nav a.ex{padding-left:22px;font-size:11.7px}nav a.o{margin-top:10px}
+nav a.on{color:var(--accent);background:var(--hover)}nav .c{color:var(--faint);font-variant-numeric:tabular-nums}
+.brand{position:fixed;top:76px;left:calc(50% - 310px - 190px);width:150px;padding:0 10px;display:inline-flex;align-items:center;gap:7px;font-size:14.4px;font-weight:600;letter-spacing:-.02em;color:var(--ink)}
+.brand:hover{text-decoration:none;opacity:.85}
+.brand svg{width:20px;height:20px;display:block;flex:none}
+.head{display:flex;align-items:baseline;justify-content:space-between;gap:16px}
+.tabs{display:flex;gap:16px;margin:0;flex:none;font-size:12.6px;color:var(--mute)}.tabs a.on{color:var(--accent)}
+@media(max-width:1000px){
+nav{position:sticky;top:0;left:auto;width:auto;z-index:2;flex-direction:row;gap:6px;overflow-x:auto;scrollbar-width:none;
+  margin:20px -18px 0;padding:10px 18px;background:var(--bg);font-size:12.6px}
+nav::-webkit-scrollbar{display:none}
+nav a{flex:0 0 auto;gap:6px;padding:5px 12px;border-radius:999px;background:var(--hover)}nav a.o{margin-top:0}
+section.lab h2{margin-top:18px}
+.brand{position:static;width:auto;padding:0;margin:0 0 14px}
+}
+@media(max-width:600px){
+main{padding:28px 18px 80px}
+.head{flex-wrap:wrap;gap:8px 16px}
+.tabs{font-size:13.5px;gap:20px}
+.s,.ps details[open] summary .s{white-space:normal}
+.new li{gap:10px}.new .d{flex:0 0 28px}
+.it{white-space:normal;overflow:visible}
+.new .k{display:none}
+.ps details[open]{margin-left:-12px;margin-right:-12px;padding:0 12px}
+}
+.ff{margin-top:36px}.ff li{display:block;margin:0 0 16px}.ff li.off{display:none}
+.ff .it{display:block;white-space:normal}
+.mt{color:var(--mute);font-size:12.6px;margin-top:2px}.mt a{color:var(--ink);opacity:.8}.mt a:hover{opacity:1}.mt .d{color:var(--accent)}
+.pf{margin-top:28px}.k{color:var(--faint);font-size:12.6px;white-space:nowrap}
+</style></head><body><main>
+<a class="brand" href="roster.html" aria-label="2ndorder"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="6" cy="18" r="2.2" fill="currentColor"/><path d="M6 11.5 A6.5 6.5 0 0 1 12.5 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity=".32"/><path d="M6 5.5 A12.5 12.5 0 0 1 18.5 18" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round"/></svg><span>2ndorder</span></a><header class="head"><div><h1>Last feed</h1><p class="sub">2026-11-22 → 2026-11-29 · 6 items</p></div><p class="tabs"><a href="roster.html">Roster</a><a href="feed.html" class="on">Last feed</a></p></header>
+<nav><a href="#all">All<span class="c">6</span></a><a href="#anthropic">Anthropic<span class="c">3</span></a><a href="#deepmind">DeepMind<span class="c">2</span></a><a href="#openai">OpenAI<span class="c">1</span></a></nav>
+<ul class="new ff"><li data-lab="anthropic"><a class="it" href="https://www.thariq.io/blog/repetition/">Repetition</a><div class="mt"><span class="d" title="2026-11-27">2d</span> · <a href="person.html#thariq-shihipar" title="ex-Anthropic · Former Member of Technical Staff, Claude Code">Thariq Shihipar</a> · Anthropic</div></li><li data-lab="deepmind"><a class="it" href="https://www.philschmid.de/mcp-2027">Why I&#x27;m Bullish on MCP for 2027</a><div class="mt"><span class="d" title="2026-11-26">3d</span> · <a href="person.html#philipp-schmid" title="DeepMind · Staff Engineer, AI Developer Experience">Philipp Schmid</a> · DeepMind</div></li><li data-lab="anthropic"><a class="it" href="https://latent.space/p/the_revolution_vs_the_renaissance_thariq_shihipar_openai/">Latent Space: The Revolution vs The Renaissance — Thariq Shihipar, OpenAI</a><div class="mt"><span class="d" title="2026-11-25">4d</span> · <a href="person.html#thariq-shihipar" title="ex-Anthropic · Former Member of Technical Staff, Claude Code">Thariq Shihipar</a> · Anthropic</div></li><li data-lab="deepmind"><a class="it" href="https://www.philschmid.de/gemini-4-neon-context-engineering">How my context engineering changed for Gemini 4 Neon</a><div class="mt"><span class="d" title="2026-11-25">4d</span> · <a href="person.html#philipp-schmid" title="DeepMind · Staff Engineer, AI Developer Experience">Philipp Schmid</a> · DeepMind</div></li><li data-lab="openai"><a class="it" href="https://x.com/SebastienBubeck/status/2125402576145572334">Matrix multiplication exponent 9/4 is tight: model proved a matching lower bound</a><div class="mt"><span class="d" title="2026-11-25">4d</span> · <a href="person.html#sebastien-bubeck" title="OpenAI · Research Scientist">Sébastien Bubeck</a> · OpenAI</div></li><li data-lab="anthropic"><a class="it" href="https://x.com/bcherny/status/2124961487454384442">Launching Claude Ship (Beta): PR Steward, Code Review, and Claude Approvals</a><div class="mt"><span class="d" title="2026-11-24">5d</span> · <a href="person.html#boris-cherny" title="Anthropic · Head of Claude Code">Boris Cherny</a> · Anthropic</div></li></ul>
+</main>
+<script>
+// lab filter: All shows everyone, a lab hides the rest (the hash remembers it)
+const links = [...document.querySelectorAll("nav a")], secs = [...document.querySelectorAll(".ff li")];
+const show = id => {
+  const has = s => s.dataset.lab.split(" ").includes(id);
+  if (!secs.some(has)) id = "all";
+  secs.forEach(s => s.classList.toggle("off", id !== "all" && !has(s)));
+  links.forEach(a => a.classList.toggle("on", a.hash === "#" + id));
+};
+links.forEach(a => a.addEventListener("click", ev => { ev.preventDefault(); history.replaceState(null, "", a.hash); show(a.hash.slice(1)); place(); }));
+const nav = document.querySelector("nav");
+const narrow = matchMedia("(max-width:1000px)");
+const place = () => { if (!nav) return; if (narrow.matches) { nav.style.top = ""; return; } const cur = document.querySelector(".ff"); if (cur) nav.style.top = Math.max(112, cur.getBoundingClientRect().top - 4) + "px"; };
+addEventListener("scroll", place, {passive: true}); addEventListener("resize", place); addEventListener("load", place);
+show(location.hash.slice(1)); place();
+</script></body></html>

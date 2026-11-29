@@ -1,0 +1,20 @@
+name: Tulsee Doshi
+aliases: []
+lab: Google DeepMind
+role: pm
+title: Senior Director, Head of Product for Gemini Models
+about: >-
+  Heads product for Google DeepMind's frontier models (Gemini, Nano Banana, Veo, Genie, Lyria); speaks
+  often on how frontier models get scoped and shipped.
+focus: [gemini, model product, multimodal]
+notable:
+  - head of product for Gemini models
+  - Lenny's Podcast 2026-11 "What it actually takes to build frontier models"
+hosts: []
+presence:
+  score: 8
+  evidence: ["Lenny's Podcast 2026-11", "Cognitive Revolution 2026-05", "Release Notes I/O 2026 episode", "AI Inside 2026-01"]
+  checked: 2026-11-29
+identity: {confidence: medium, resolved_via: websearch}
+found_via: websearch
+evidence_url: https://www.lennysnewsletter.com/p/what-it-actually-takes-to-build-frontier

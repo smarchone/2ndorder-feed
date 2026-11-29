@@ -1,0 +1,20 @@
+name: Dianne Penn
+aliases: [Dianne Na Penn, Diane Penn]
+lab: Anthropic
+role: pm
+title: Head of Product, Research and Labs
+about: >-
+  Anthropic's first technical PM (2023). She now runs product for the research and Labs teams,
+  which links model capability bets to products like Claude Code.
+focus: [research product, model launches, labs]
+notable:
+  - first technical PM at Anthropic
+  - previously worked on Alexa AI at Amazon
+hosts: []
+presence:
+  score: 6
+  evidence: ["Lenny's Podcast 2026-07", "Code with Claude Tokyo keynote 2026-06", "Slush 2026 speaker"]
+  checked: 2026-11-28
+identity: {confidence: medium, resolved_via: websearch}
+found_via: websearch
+evidence_url: https://www.lennysnewsletter.com/p/anthropics-first-technical-pm-on

@@ -1,0 +1,20 @@
+name: Diego Rivas
+aliases: []
+lab: Google DeepMind
+role: pm
+title: Group Product Manager
+about: >-
+  Product lead for Genie, DeepMind's interactive world model. Co-authored the Genie 4 launch
+  (2026-10) and the Project Genie launch, and briefed the press on both.
+focus: [world models, genie, interactive media]
+notable:
+  - co-author of the Genie 4 announcement (2026-10-27)
+  - co-author of the Project Genie launch post
+hosts: []
+presence:
+  score: 6
+  evidence: ["Genie 4 launch post 2026-10 (with Raia Hadsell)", "TechCrunch Genie 4 briefing quotes", "Genie 4 availability post"]
+  checked: 2026-11-28
+identity: {confidence: medium, resolved_via: websearch}
+found_via: 'author: Google Blog · DeepMind'
+evidence_url: https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/

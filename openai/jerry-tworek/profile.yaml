@@ -1,0 +1,22 @@
+name: Jerry Tworek
+aliases: []
+lab: ex-OpenAI
+role: researcher
+title: Founder, Core Automation (previously VP of Research, OpenAI)
+about: >-
+  Spent nearly seven years at OpenAI architecting Codex and the o1/o3 reasoning models before
+  leaving in early 2026 to found Core Automation. Speaks candidly about RL scaling limits and continual learning.
+focus: [reasoning, reinforcement learning, continual learning, automated research]
+notable:
+  - key architect behind OpenAI o1, o3, and Codex
+  - led early OpenAI robotics (Rubik's cube hand)
+  - founder of Core Automation (2026)
+x: MillionInt
+hosts: []
+presence:
+  score: 8
+  evidence: ["Core Memory Podcast Ep 53 exit interview 2026", "The MAD Podcast & AGI House talks on RL scaling and evals 2026", "active on X"]
+  checked: 2026-11-28
+identity: {confidence: high, resolved_via: websearch}
+found_via: websearch
+evidence_url: https://x.com/MillionInt

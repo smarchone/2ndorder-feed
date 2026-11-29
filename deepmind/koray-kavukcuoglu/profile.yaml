@@ -1,0 +1,22 @@
+name: Koray Kavukcuoglu
+aliases: []
+lab: Google DeepMind
+role: manager
+title: SVP, Google DeepMind; Chief AI Architect, Google
+about: >-
+  Runs Google DeepMind day to day since the 2026-08 reshuffle (Gemini models, Frontier AI research, Gemini
+  app and developer teams); previously DeepMind CTO.
+focus: [gemini, frontier models, agi]
+notable:
+  - SVP of Google DeepMind (2026-08)
+  - Chief AI Architect, Google
+  - formerly CTO of Google DeepMind
+x: koraykv
+hosts: []
+presence:
+  score: 7
+  evidence: ["Release Notes: This Is How We Are Going to Build AGI", "Gemini co-leads conversation (I/O 2026)", "2026-08 leadership change coverage"]
+  checked: 2026-11-29
+identity: {confidence: high, resolved_via: websearch}
+found_via: websearch
+evidence_url: https://blog.google/company-news/inside-google/message-ceo/next-chapter-ai-momentum/

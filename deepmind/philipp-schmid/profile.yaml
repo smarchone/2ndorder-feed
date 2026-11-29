@@ -1,0 +1,23 @@
+name: Philipp Schmid
+aliases: [philschmid]
+lab: Google DeepMind
+role: engineer
+title: Staff Engineer, AI Developer Experience
+about: >-
+  Builds Google DeepMind's AI developer-experience team; writes frequent hands-on posts and workshops
+  on Gemini, agents and context engineering.
+focus: [agents, gemini api, developer experience, context engineering]
+notable:
+  - formerly Tech Lead at Hugging Face
+  - AI Engineer Europe 2026 workshop and agents talk
+gh: philschmid
+x: _philschmid
+blog: https://www.philschmid.de/rss
+hosts: []
+presence:
+  score: 8
+  evidence: ["blog posts weekly (latest 2026-11-26)", "AI Engineer Europe 2026 workshop + talk"]
+  checked: 2026-11-29
+identity: {confidence: high, resolved_via: websearch}
+found_via: websearch
+evidence_url: https://www.ai.engineer/speakers/philipp-schmid

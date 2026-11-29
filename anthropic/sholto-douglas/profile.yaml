@@ -1,0 +1,21 @@
+name: Sholto Douglas
+aliases: []
+lab: Anthropic
+role: researcher
+title: Member of Technical Staff, RL scaling
+about: >-
+  Works on scaling reinforcement learning for Claude at Anthropic, after DeepMind. A frequent
+  podcast voice on RL, coding agents and AGI timelines.
+focus: [reinforcement learning, scaling, coding agents]
+notable:
+  - Dwarkesh Podcast guest (with Trenton Bricken), 2024 and 2025
+  - ex-Google DeepMind
+x: _sholtodouglas
+hosts: []
+presence:
+  score: 6
+  evidence: ["American Optimist Ep 164 'Inside Anthropic' 2026-10", "TBPN 2026-02 on Opus 4.6"]
+  checked: 2026-11-28
+identity: {confidence: high, resolved_via: websearch}
+found_via: websearch
+evidence_url: https://podwise.ai/episodes/9041689

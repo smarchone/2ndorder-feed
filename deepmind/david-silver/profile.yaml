@@ -1,0 +1,21 @@
+name: David Silver
+aliases: []
+lab: Google DeepMind
+role: researcher
+title: Founder and CEO, Ineffable Intelligence (ex-Google DeepMind)
+about: >-
+  Led AlphaGo and AlphaZero at Google DeepMind; left in 2026-01 to found Ineffable Intelligence, betting
+  on a "superlearner" that learns from experience rather than human data.
+focus: [reinforcement learning, learning from experience, superintelligence]
+notable:
+  - led AlphaGo, AlphaZero and AlphaStar RL work
+  - founded Ineffable Intelligence (2026)
+  - co-author of "Welcome to the Era of Experience"
+hosts: []
+presence:
+  score: 7
+  evidence: ["Sequoia podcast with Lasse Espeholt (2026)", "Slush talk 2026-11 (Sifted)"]
+  checked: 2026-11-29
+identity: {confidence: high, resolved_via: websearch}
+found_via: websearch
+evidence_url: https://sequoiacap.com/podcast/david-silver-and-lasse-espeholt-of-ineffable-intelligence-a-superlearner-for-the-age-of-experience

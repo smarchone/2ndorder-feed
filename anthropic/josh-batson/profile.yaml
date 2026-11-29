@@ -1,0 +1,19 @@
+name: Josh Batson
+aliases: []
+lab: Anthropic
+role: researcher
+title: Research Scientist, Interpretability
+about: >-
+  Leads the circuits effort on Anthropic's mechanistic interpretability team, whose work traces how
+  Claude computes its answers.
+focus: [mechanistic interpretability, circuits, attribution graphs]
+notable:
+  - co-author of "On the Biology of a Large Language Model" (attribution graphs, 2025)
+hosts: []
+presence:
+  score: 5
+  evidence: ["talk 'Interpretability: From Art Towards Science' 2026-08-31 (Math Institutes)", "Lawfare Daily guest"]
+  checked: 2026-11-28
+identity: {confidence: medium, resolved_via: websearch}
+found_via: websearch
+evidence_url: https://www.mathinstitutes.org/videos/25025

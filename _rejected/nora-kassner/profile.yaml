@@ -1,0 +1,12 @@
+name: Nora Kassner
+lab: Google DeepMind
+title: Research Scientist, Google DeepMind
+found_via: 'author: Google Blog · AI'
+evidence_url: https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/
+presence:
+  score: null
+  evidence:
+  - Introducing Tool Retrieval in the Gemini API
+rejected:
+  'on': '2026-11-28'
+  why: 'presence 4: one Gemini API blog post plus 2025 papers'

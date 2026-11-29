@@ -1,0 +1,22 @@
+name: Paige Bailey
+aliases: [DynamicWebPaige]
+lab: Google DeepMind
+role: engineer
+title: Developer Experience Lead
+about: >-
+  Leads AI developer relations at Google DeepMind; gives frequent conference talks and workshops on the
+  latest Gemini, Gemma and Antigravity tooling.
+focus: [developer experience, gemini, coding agents]
+notable:
+  - ex-GitHub
+  - talk Research to Reality with Google DeepMind (AI Engineer World's Fair 2026)
+gh: dynamicwebpaige
+x: dynamicwebpaige
+hosts: []
+presence:
+  score: 7
+  evidence: ["AI Dev 26 x SF 2026-05", "AI Engineer World's Fair 2026", "WeAreDevelopers World Congress NA 2026-09"]
+  checked: 2026-11-29
+identity: {confidence: high, resolved_via: websearch}
+found_via: websearch
+evidence_url: https://www.ai.engineer/speakers/paige-bailey

@@ -1,0 +1,24 @@
+name: Nicholas Carlini
+aliases: []
+lab: Anthropic
+role: researcher
+title: Research Scientist
+about: >-
+  Adversarial ML and security researcher; joined Anthropic from Google DeepMind in 2025. Now
+  stress-tests Claude's offensive security capabilities and writes long, widely read blog posts.
+focus: [security, adversarial ml, evals, coding agents]
+notable:
+  - built a C compiler with parallel Claude instances (2026-02 post)
+  - "\"Black-Hat LLMs\" talk at [un]prompted 2026"
+  - ex-Google DeepMind; many best-paper awards in adversarial ML
+x: ncarlini
+gh: carlini
+blog: https://nicholas.carlini.com/writing/feed.xml
+hosts: []
+presence:
+  score: 6
+  evidence: ["blog post 2026-11", "Mythos security testing coverage (Bloomberg Gov, Simon Willison) 2026-06", "Risky Business interview 2026-04"]
+  checked: 2026-11-28
+identity: {confidence: high, resolved_via: websearch}
+found_via: websearch
+evidence_url: https://nicholas.carlini.com/writing/

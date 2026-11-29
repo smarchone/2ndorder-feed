@@ -1,0 +1,23 @@
+name: Liam Fedus
+aliases: []
+lab: ex-OpenAI
+role: researcher
+title: Co-Founder, Periodic Labs (previously VP of Research, Post-Training, OpenAI)
+about: >-
+  Former VP of Post-Training Research at OpenAI and co-creator of ChatGPT, now co-founder of
+  Periodic Labs building autonomous physical-science laboratories and RL for materials discovery.
+focus: [post-training, AI for science, reinforcement learning, materials discovery]
+notable:
+  - VP of Post-Training Research at OpenAI; co-creator of ChatGPT
+  - co-founder of Periodic Labs with Ekin Dogus Cubuk
+  - author of Switch Transformers (MoE scaling)
+x: LiamFedus
+gh: liamb315
+hosts: []
+presence:
+  score: 8
+  evidence: ["Latent Space podcast 2026-10", "The Frontier podcast 2026-10", "Ray Summit 2026 keynote 2026-09", "No Priors podcast 2026-04"]
+  checked: 2026-11-28
+identity: {confidence: high, resolved_via: websearch}
+found_via: websearch
+evidence_url: https://x.com/LiamFedus

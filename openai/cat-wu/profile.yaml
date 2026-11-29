@@ -1,0 +1,23 @@
+name: Cat Wu
+aliases: []
+lab: OpenAI
+role: pm
+title: Product management lead, core products (previously Head of Product, Claude Code, Anthropic)
+about: >-
+  Ran product for Claude Code and Cowork at Anthropic from 2024 to 2026, then left in November 2026
+  to lead product management for OpenAI's core products. A key voice on how coding agents change
+  product work.
+focus: [coding agents, product, agent UX]
+notable:
+  - Head of Product, Claude Code; product lead, Cowork
+  - previously product engineer at Scale AI, engineering manager at Dagster
+x: _catwu
+blog: https://catwu.substack.com/feed
+hosts: []
+presence:
+  score: 7
+  evidence: ["AI Engineer World's Fair 2026 fireside (Claude Fable, Claude Tag)", "Lenny's Newsletter: how Anthropic's product team moves", "moved to OpenAI 2026-11"]
+  checked: 2026-11-28
+identity: {confidence: high, resolved_via: websearch}
+found_via: websearch
+evidence_url: https://www.ai.engineer/talks/uU5Gv2h8-9g-claude-fable-claude-tag-anthropics-culture

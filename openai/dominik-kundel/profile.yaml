@@ -1,0 +1,23 @@
+name: Dominik Kundel
+aliases: []
+lab: OpenAI
+role: engineer
+title: Developer Experience Engineer
+about: >-
+  Builds developer experience, SDKs, and agent tooling at OpenAI, including work on Codex and
+  openai-agents-python. Regularly presents workshops and talks on practical agentic software development.
+focus: [developer experience, coding agents, Codex, SDKs]
+notable:
+  - core contributor to OpenAI agent SDKs (openai-agents-python) and Codex DevEx
+  - AI Engineer Code Summit 2026 workshop speaker on Codex workflows
+x: dkundel
+gh: dkundel
+blog: https://dkundel.com/rss.xml
+hosts: []
+presence:
+  score: 7
+  evidence: ["AI Engineer Code Summit 2026 Codex workshop 2026-11", "Temporal Replay 2026 talk on OpenAI using Codex", "active GitHub and blog"]
+  checked: 2026-11-28
+identity: {confidence: high, resolved_via: websearch}
+found_via: websearch
+evidence_url: https://dkundel.com/

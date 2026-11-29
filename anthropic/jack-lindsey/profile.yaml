@@ -1,0 +1,22 @@
+name: Jack Lindsey
+aliases: []
+lab: Anthropic
+role: researcher
+title: Research Scientist, Interpretability (leads the model psychiatry team)
+about: >-
+  Leads Anthropic's "model psych" interpretability team, which studies the most human-like
+  behaviors of models. Recent work reads out the concepts models represent internally but never
+  say aloud.
+focus: [interpretability, introspection, model psychology, alignment auditing]
+notable:
+  - co-author of the Jacobian lens (J-lens), Transformer Circuits 2026-10
+  - J-space / hidden reasoning research covered by MIT Technology Review 2026-07
+x: Jack_W_Lindsey
+hosts: []
+presence:
+  score: 7
+  evidence: ["Transformer Circuits October 2026 update (J-lens)", "MIT Tech Review coverage 2026-07", "Niskanen podcast 2026-04"]
+  checked: 2026-11-28
+identity: {confidence: high, resolved_via: websearch}
+found_via: websearch
+evidence_url: https://transformer-circuits.pub/2026/october-update/

@@ -1,0 +1,12 @@
+name: Sami Kizilbash
+lab: Google DeepMind
+title: Head of Developer Ecosystems
+found_via: 'author: Google Blog · DeepMind'
+evidence_url: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-apac/
+presence:
+  score: null
+  evidence:
+  - Backing 16 green AI projects in Asia-Pacific
+rejected:
+  'on': '2026-11-28'
+  why: 'presence 2: developer-ecosystem grants post, no frontier output'

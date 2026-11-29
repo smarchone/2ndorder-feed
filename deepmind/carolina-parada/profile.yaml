@@ -1,0 +1,19 @@
+name: Carolina Parada
+aliases: []
+lab: Google DeepMind
+role: manager
+title: VP, Head of Robotics
+about: >-
+  Heads robotics at Google DeepMind and led the Gemini Robotics 2 launch (whole-body humanoid control,
+  multi-robot coordination).
+focus: [robotics, embodied ai, vla models]
+notable:
+  - author of the Gemini Robotics 2 announcement (2026-07)
+hosts: []
+presence:
+  score: 7
+  evidence: ["DeepMind blog: Gemini Robotics 2 (2026-07)", "Automated podcast ep. 58 (2026-09)", "RAISE Summit keynote"]
+  checked: 2026-11-29
+identity: {confidence: medium, resolved_via: websearch}
+found_via: websearch
+evidence_url: https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/

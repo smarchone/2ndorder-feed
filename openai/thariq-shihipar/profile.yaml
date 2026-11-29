@@ -1,0 +1,23 @@
+name: Thariq Shihipar
+aliases: [Thariq]
+lab: OpenAI
+role: engineer
+about: >-
+  Built Claude Code's agent tooling and interaction patterns at Anthropic, then moved to OpenAI
+  (announced 2026-11); writes and talks widely about coding agents, prompting and agent design.
+focus: [coding agents, agent design, prompting]
+notable:
+  - Claude Code team member at Anthropic (2025–2026)
+  - co-led an 80% cut to Claude Code's system prompt
+  - YC W20 founder
+x: trq212
+gh: ThariqS
+blog: https://thariq.io/rss.xml
+hosts: []
+presence:
+  score: 8
+  evidence: ["Latent Space 2026-11-25 (The Revolution vs The Renaissance, AI Engineer CODE talk)", "Latent Space guest 2026-09 (Claude Code's Next Era)", "AI Engineer World's Fair 2026 fireside with Cat Wu + Simon Willison"]
+  checked: 2026-11-29
+identity: {confidence: high, resolved_via: websearch}
+found_via: 'guest: Latent Space'
+evidence_url: https://latent.space/p/the_revolution_vs_the_renaissance_thariq_shihipar_openai/

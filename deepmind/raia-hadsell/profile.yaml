@@ -1,0 +1,20 @@
+name: Raia Hadsell
+aliases: []
+lab: Google DeepMind
+role: manager
+title: VP of Research
+about: >-
+  VP of Research and co-lead of Google DeepMind's Frontier AI unit; talks on research beyond language
+  models (world models, embeddings, weather forecasting).
+focus: [world models, embeddings, weather forecasting, continual learning]
+notable:
+  - GraphCast / GenCast weather models
+  - Gemini Embedding 2
+hosts: []
+presence:
+  score: 7
+  evidence: ["RAAIS 2026 talk", "AI Engineer Europe 2026", "EmTech Future 2026 speaker"]
+  checked: 2026-11-29
+identity: {confidence: medium, resolved_via: websearch}
+found_via: websearch
+evidence_url: https://press.airstreet.com/p/raia-hadsell-deepmind

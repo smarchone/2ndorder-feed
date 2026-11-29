@@ -1,0 +1,22 @@
+name: Jeff Dean
+aliases: []
+lab: Google DeepMind
+role: researcher
+title: Co-founder and CEO, Discovery Loop (ex-Chief Scientist, Google DeepMind)
+about: >-
+  Former Google DeepMind and Google Research chief scientist and Gemini co-lead; left in 2026-08 to
+  co-found Discovery Loop, which aims to automate the ML research loop (data, evals, architecture).
+focus: [automated research, ml systems, mixture of experts, gemini]
+notable:
+  - co-led Gemini
+  - MapReduce, TensorFlow, Google Brain
+  - co-founded Discovery Loop (2026-08)
+x: JeffDean
+hosts: []
+presence:
+  score: 8
+  evidence: ["Stanford fireside chat 2026-08-07", "YC Startup School talk 2026-07", "Gemini co-leads conversation (I/O 2026)"]
+  checked: 2026-11-29
+identity: {confidence: high, resolved_via: websearch}
+found_via: websearch
+evidence_url: https://geekwire.com/2026/the-startup-idea-that-convinced-a-uw-computer-science-legend-to-leave-google-after-27-years

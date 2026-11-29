@@ -1,0 +1,23 @@
+name: Ari Weinstein
+aliases: []
+lab: OpenAI
+role: pm
+title: Product Lead, Computer Use Agents
+about: >-
+  Leads product for OpenAI's Computer Use Agent (CUA) team after OpenAI acquired his startup
+  Software Applications Incorporated (Sky). Talks about pushing computer-use agents past human speed.
+focus: [computer use, agents, desktop automation, developer tools]
+notable:
+  - co-founder and CEO of Software Applications Incorporated (Sky), acquired by OpenAI
+  - co-creator of Workflow (acquired by Apple, became Apple Shortcuts)
+  - Product Lead for OpenAI Computer Use Agents
+x: AriX
+gh: AriX
+hosts: []
+presence:
+  score: 7
+  evidence: ["Latent Space podcast on OpenAI CUA and agent stack 2026-09", "The a16z Show podcast on computer-use agents 2026-10"]
+  checked: 2026-11-28
+identity: {confidence: high, resolved_via: websearch}
+found_via: websearch
+evidence_url: https://x.com/AriX

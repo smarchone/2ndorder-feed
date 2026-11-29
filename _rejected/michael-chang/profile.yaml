@@ -1,0 +1,12 @@
+name: Michael Chang
+lab: Google DeepMind
+title: Google DeepMind engineer
+found_via: 'author: Google Blog · DeepMind'
+evidence_url: https://blog.google/innovation-and-ai/technology/ai/love-rendered-film/
+presence:
+  score: null
+  evidence:
+  - Recreating a 70-year love story frame by frame
+rejected:
+  'on': '2026-11-28'
+  why: 'presence 2: one creative-film blog post; common name'

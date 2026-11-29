@@ -1,0 +1,12 @@
+name: Lindsey Lanquist
+lab: Google DeepMind
+title: Contributor
+found_via: 'author: Google Blog · DeepMind'
+evidence_url: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/alphagenome-disease-research/
+presence:
+  score: null
+  evidence:
+  - How genome mapping can help researchers better understand disease
+rejected:
+  'on': '2026-11-28'
+  why: 'presence 2: blog contributor byline only'

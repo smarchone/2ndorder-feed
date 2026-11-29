@@ -1,0 +1,22 @@
+name: Nikunj Handa
+aliases: []
+lab: OpenAI
+role: pm
+title: Head of Product, API
+about: >-
+  Leads product for OpenAI's API platform, focusing on developer primitives and infrastructure for
+  autonomous agents including the Responses API, Decisions API, and prompt caching.
+focus: [agent infrastructure, developer APIs, inference, tool use]
+notable:
+  - Head of Product for the OpenAI API platform (Responses API, Decisions API)
+  - previously product and engineering roles at Stripe, Check, and Watershed
+x: nikunjhanda
+gh: nknj
+hosts: []
+presence:
+  score: 7
+  evidence: ["Latent Space podcast on OpenAI DevDay agent stack 2026-09", "Unsupervised / TBPN appearances on agentic APIs 2026"]
+  checked: 2026-11-28
+identity: {confidence: high, resolved_via: websearch}
+found_via: websearch
+evidence_url: https://github.com/nknj

@@ -1,0 +1,12 @@
+name: Anish Nangia
+lab: Google DeepMind
+title: Product Manager, Google DeepMind
+found_via: 'author: Google Blog · AI'
+evidence_url: https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/
+presence:
+  score: null
+  evidence:
+  - 'Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips'
+rejected:
+  'on': '2026-11-28'
+  why: 'presence 2: only a byline, no other public output found'

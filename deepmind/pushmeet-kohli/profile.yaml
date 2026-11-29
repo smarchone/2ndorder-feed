@@ -1,0 +1,20 @@
+name: Pushmeet Kohli
+aliases: []
+lab: Google DeepMind
+role: manager
+title: VP, Science and Strategic Initiatives
+about: >-
+  Leads Google DeepMind's science unit (AlphaFold, AlphaEvolve, SynthID) and is a frequent public
+  voice on AI for scientific discovery.
+focus: [ai for science, alphaevolve, synthid, reliable ai]
+notable:
+  - leads DeepMind Science and Strategic Initiatives
+  - SynthID AI-content identification rollout (2026-11)
+hosts: []
+presence:
+  score: 6
+  evidence: ["Google Blog: SynthID post 2026-11", "Google DeepMind: The Podcast 2026-03 (AlphaGo 10 years)", "Google AI Release Notes and Sequoia Training Data guest"]
+  checked: 2026-11-28
+identity: {confidence: high, resolved_via: websearch}
+found_via: 'author: Google Blog · DeepMind'
+evidence_url: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/synth-id-ai-content/

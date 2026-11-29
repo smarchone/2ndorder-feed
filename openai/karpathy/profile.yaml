@@ -1,0 +1,25 @@
+# Seed profile. Normally written by the `profile` skill.
+name: Andrej Karpathy
+aliases: [Karpathy]
+lab: ex-OpenAI
+role: researcher
+title: Founder, Eureka Labs           # exact current title
+about: >-
+  Teaches and builds LLMs from scratch in public; previously founding member at OpenAI
+  and director of AI at Tesla (Autopilot).
+focus: [llm training, education, agents, software 3.0]
+notable:
+  - founding member of OpenAI; led Tesla Autopilot vision
+  - nanoGPT / nanochat, Neural Networks: Zero to Hero
+  - coined "vibe coding"
+x: karpathy
+gh: karpathy
+yt: UCXUPKJO5MZQN11PqgIvyuvQ        # channel id, feeds youtube.py
+blog: https://karpathy.github.io/feed.xml
+hosts: []                           # podcast feeds they host
+presence:
+  score: 9
+  evidence: [nanochat repo, Zero to Hero videos]
+  checked: 2026-11-28
+identity: {confidence: high, resolved_via: seed}
+found_via: seed

@@ -1,0 +1,23 @@
+name: Noam Brown
+aliases: []
+lab: OpenAI
+role: researcher
+title: Research Scientist
+about: >-
+  Leads reasoning and multi-agent research at OpenAI, building on his foundational work on o1/o3
+  and test-time compute scaling. Speaks frequently on agent swarms, evals, and scaling thinking time.
+focus: [reasoning, test-time compute, multi-agent systems, reinforcement learning]
+notable:
+  - key researcher behind OpenAI o1 and o3 reasoning models
+  - created superhuman poker AI Libratus and Pluribus
+  - co-creator of Meta CICERO (Diplomacy AI)
+x: polynoamial
+blog: https://noambrown.com/feed.xml
+hosts: []
+presence:
+  score: 9
+  evidence: ["Dwarkesh Podcast on agent swarms and alignment 2026-09", "No Priors podcast on test-time compute and benchmarks 2026-06", "Sequoia Capital live talk 2026"]
+  checked: 2026-11-28
+identity: {confidence: high, resolved_via: websearch}
+found_via: websearch
+evidence_url: https://noambrown.com/

@@ -1,0 +1,22 @@
+name: Sébastien Bubeck
+aliases: [Sebastien Bubeck]
+lab: OpenAI
+role: researcher
+title: Research Scientist
+about: >-
+  Works on automated mathematics, reasoning, and the physics of AGI at OpenAI after previously
+  serving as VP of AI at Microsoft Research. Frequently speaks on LLMs solving open math problems.
+focus: [reasoning, mathematics, AI for science, foundation models]
+notable:
+  - lead author of Sparks of Artificial General Intelligence (GPT-4)
+  - led Phi small language models at Microsoft Research
+  - OpenAI automated mathematics and proof generation research
+x: SebastienBubeck
+hosts: []
+presence:
+  score: 8
+  evidence: ["The OpenAI Podcast Ep 17 on AI and math 2026", "IPAM & STOC 2026 keynotes on LLMs and math", "active on X on OpenAI math proofs 2026-09"]
+  checked: 2026-11-28
+identity: {confidence: high, resolved_via: websearch}
+found_via: websearch
+evidence_url: https://sbubeck.com/

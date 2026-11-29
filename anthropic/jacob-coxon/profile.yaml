@@ -1,0 +1,19 @@
+name: Jacob Coxon
+aliases: []
+lab: ex-Anthropic
+role: researcher
+about: >-
+  Spent three years training models, first at OpenAI and then at Anthropic. He quit on 2026-09-08
+  with a viral X thread warning about the race to superintelligence, and has been on a media tour
+  since. His output is now commentary, not technical work.
+focus: [ai safety, ai risk, model training]
+notable:
+  - resignation thread widely reported at 90M+ views (2026-09)
+hosts: []
+presence:
+  score: 5
+  evidence: ["resignation thread 2026-09 (Fortune, Euronews, Newsweek)", "Stanford HAI conversation 2026-11"]
+  checked: 2026-11-28
+identity: {confidence: medium, resolved_via: websearch}
+found_via: websearch
+evidence_url: https://www.fortune.com/2026/09/09/anthropic-researcher-resigns-warn-ai-companies-gambling-with-lives/

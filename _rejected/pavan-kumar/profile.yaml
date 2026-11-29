@@ -1,0 +1,12 @@
+name: Pavan Kumar
+lab: Google DeepMind
+title: Group Product Manager, Google Labs
+found_via: 'author: Google Blog · DeepMind'
+evidence_url: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/
+presence:
+  score: null
+  evidence:
+  - Genie 4 is now available
+rejected:
+  'on': '2026-11-28'
+  why: 'presence 2: only a byline, no other public output found (Google Labs)'

@@ -1,0 +1,12 @@
+name: Yossi Matias
+lab: Google DeepMind
+title: VP, Google & GM, Google Research
+found_via: 'author: Google Blog · DeepMind'
+evidence_url: https://blog.google/innovation-and-ai/technology/health/ai-health-research/
+presence:
+  score: null
+  evidence:
+  - Applying technology to understand and treat disease
+rejected:
+  'on': '2026-11-28'
+  why: Google Research GM (not DeepMind), executive level

@@ -1,0 +1,21 @@
+name: Alexander Embiricos
+aliases: []
+lab: OpenAI
+role: pm
+title: Product Lead, Codex & Agents
+about: >-
+  Leads product for OpenAI's Codex coding agent and subsequent personal agent products like Dots.
+  Speaks regularly on asynchronous software engineering, agent delegation, and developer bottlenecks.
+focus: [coding agents, Codex, developer workflows, personal agents]
+notable:
+  - Product Lead for OpenAI Codex
+  - leads product for OpenAI personal agents (Dots)
+x: embirico
+hosts: []
+presence:
+  score: 8
+  evidence: ["TechCrunch Disrupt 2026 talk on personal agents and Dots", "Lenny's Podcast on OpenAI Codex 2026", "20VC and a16z Podcast appearances 2026"]
+  checked: 2026-11-28
+identity: {confidence: high, resolved_via: websearch}
+found_via: websearch
+evidence_url: https://x.com/embirico

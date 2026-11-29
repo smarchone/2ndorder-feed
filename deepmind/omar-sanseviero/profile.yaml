@@ -1,0 +1,23 @@
+name: Omar Sanseviero
+aliases: []
+lab: Google DeepMind
+role: engineer
+title: Lead, AI Developer Experience
+about: >-
+  Leads developer experience for Gemma, AI Studio and the Gemini API at Google DeepMind; public face of
+  the Gemma 4 open-model launch.
+focus: [open models, gemma, developer experience]
+notable:
+  - Gemma 4 launch (2026-04)
+  - formerly at Hugging Face
+gh: osanseviero
+x: osanseviero
+blog: https://osanseviero.github.io/hackerllama/blog/index.xml
+hosts: []
+presence:
+  score: 7
+  evidence: ["AI Engineer Europe 2026: Gemma 4 talk", "RAISE Summit 2026 speaker", "Google Cloud Next speaker"]
+  checked: 2026-11-29
+identity: {confidence: high, resolved_via: websearch}
+found_via: websearch
+evidence_url: https://ai.engineer/talks/_gVFUEdhCyI-gemma-deepminds-family-open-models

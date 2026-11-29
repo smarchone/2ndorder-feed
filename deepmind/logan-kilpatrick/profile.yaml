@@ -1,0 +1,23 @@
+name: Logan Kilpatrick
+aliases: [Logan K]
+lab: Google DeepMind
+role: pm
+title: Product Lead, Google AI Studio and Gemini API
+about: >-
+  Leads Google AI Studio and the Gemini API; the main public voice for Gemini to developers and host of
+  Google AI: Release Notes.
+focus: [gemini api, developer tools, agents]
+notable:
+  - leads Google AI Studio and Gemini API
+  - co-announced managed agents in the Gemini API (2026-05)
+  - host of Google AI: Release Notes podcast
+x: OfficialLoganK
+gh: logankilpatrick
+hosts: [https://google-ai-release-notes.podigee.io/feed/mp3]
+presence:
+  score: 9
+  evidence: ["Sequoia podcast: Why the Model Eats the Harness", "Cognitive Revolution 2026-05 with Tulsee Doshi", "hosts Release Notes (Koray Kavukcuoglu episode)"]
+  checked: 2026-11-29
+identity: {confidence: high, resolved_via: websearch}
+found_via: websearch
+evidence_url: https://sequoiacap.com/podcast/google-deepminds-logan-kilpatrick-why-the-model-eats-the-harness

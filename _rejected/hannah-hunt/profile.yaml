@@ -1,0 +1,12 @@
+name: Hannah Hunt
+lab: Google DeepMind
+title: Contributor
+found_via: 'author: Google Blog · DeepMind'
+evidence_url: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/weathernext-extreme-weather-cyclone-predictions/
+presence:
+  score: null
+  evidence:
+  - 'Ask a Scientist: How do researchers use AI to predict a cyclone?'
+rejected:
+  'on': '2026-11-28'
+  why: 'presence 2: blog contributor byline only'

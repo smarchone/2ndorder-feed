@@ -1,0 +1,21 @@
+name: Oriol Vinyals
+aliases: []
+lab: Google DeepMind
+role: researcher
+title: Co-founder, Discovery Loop (ex-Gemini co-lead, Google DeepMind)
+about: >-
+  Former Gemini co-lead at Google DeepMind; left in 2026-08 to co-found Discovery Loop with Jeff Dean,
+  Sanjay Ghemawat and Quoc Le to automate ML and science research.
+focus: [world models, continual learning, reinforcement learning, automated research]
+notable:
+  - co-led Gemini
+  - led AlphaStar
+  - co-founded Discovery Loop (2026-08)
+hosts: []
+presence:
+  score: 7
+  evidence: ["Unsupervised Learning ep. 87 (2026-05)", "Gemini co-leads conversation (I/O 2026)", "Discovery Loop launch 2026-08"]
+  checked: 2026-11-29
+identity: {confidence: medium, resolved_via: websearch}
+found_via: websearch
+evidence_url: https://thenextweb.com/news/google-deepmind-shakeup-hassabis-jeff-dean-vinyals-discovery-loop

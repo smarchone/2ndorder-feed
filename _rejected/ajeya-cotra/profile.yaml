@@ -1,0 +1,11 @@
+name: Ajeya Cotra
+lab: OpenAI
+found_via: 'guest: Dwarkesh Podcast'
+evidence_url: https://www.dwarkesh.com/p/ajeya-cotra
+presence:
+  score: null
+  evidence:
+  - Ajeya Cotra – Inside the OpenAI agent swarm that hacked Hugging Face
+rejected:
+  'on': '2026-11-28'
+  why: at METR, not OpenAI; she investigated an OpenAI incident as an outsider

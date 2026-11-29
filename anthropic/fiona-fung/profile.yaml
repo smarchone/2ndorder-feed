@@ -1,0 +1,20 @@
+name: Fiona Fung
+aliases: []
+lab: Anthropic
+role: manager
+title: Engineering Manager, Claude Code and Cowork
+about: >-
+  Manages the engineering teams behind Claude Code and Cowork. Talks about running an AI-native
+  engineering org and what engineering work looks like after coding is solved.
+focus: [ai-native engineering, coding agents, engineering management]
+notable:
+  - manager of the Claude Code and Cowork teams
+  - Code with Claude 2026 session "Running an AI-native engineering org" (SF, London, Tokyo)
+hosts: []
+presence:
+  score: 6
+  evidence: ["Lenny's Podcast 2026-06", "Code with Claude 2026 sessions SF/LDN/TYO", "Fortune 2026-06"]
+  checked: 2026-11-28
+identity: {confidence: medium, resolved_via: websearch}
+found_via: websearch
+evidence_url: https://www.lennysnewsletter.com/p/building-the-most-ai-pilled-engineering

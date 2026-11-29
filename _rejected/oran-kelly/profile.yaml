@@ -1,0 +1,12 @@
+name: Oran Kelly
+lab: Google DeepMind
+title: Research Scientist
+found_via: 'author: Google Blog · DeepMind'
+evidence_url: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/
+presence:
+  score: null
+  evidence:
+  - We’re launching Humanity’s First Exam and a Kaggle hackathon to test LLM reliability.
+rejected:
+  'on': '2026-11-28'
+  why: 'presence 2: only a byline, no other public output found'

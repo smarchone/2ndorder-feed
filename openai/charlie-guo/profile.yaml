@@ -1,0 +1,24 @@
+name: Charlie Guo
+aliases: []
+lab: OpenAI
+role: engineer
+title: Developer Experience Engineer
+about: >-
+  Developer Experience engineer at OpenAI focused on Codex, developer tooling, and agentic workflows,
+  and author of the Artificial Ignorance newsletter on AI and software engineering.
+focus: [coding agents, Codex, developer tools, AI engineering]
+notable:
+  - author of Artificial Ignorance (ignorance.ai)
+  - AI Engineer Code Summit 2026 workshop speaker on Codex workflows
+  - Y Combinator founder prior to OpenAI
+x: charlieguo
+gh: charlielguo
+blog: https://www.ignorance.ai/feed
+hosts: []
+presence:
+  score: 7
+  evidence: ["AI Engineer Code Summit 2026 Codex workshop 2026-11", "regular essays on Artificial Ignorance newsletter"]
+  checked: 2026-11-28
+identity: {confidence: high, resolved_via: websearch}
+found_via: websearch
+evidence_url: https://www.ignorance.ai/

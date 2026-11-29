@@ -1,0 +1,22 @@
+name: Demis Hassabis
+aliases: []
+lab: Google DeepMind
+role: researcher
+title: Chair, Google DeepMind; Chief Scientist, Alphabet
+about: >-
+  Co-founder and former CEO of Google DeepMind; since 2026-08 chair of GDM and Alphabet chief scientist,
+  still overseeing Gemini model development and leading Isomorphic Labs.
+focus: [agi, ai for science, world models, gemini]
+notable:
+  - co-founded DeepMind
+  - AlphaFold (2024 Nobel Prize in Chemistry)
+  - leads Isomorphic Labs
+x: demishassabis
+hosts: []
+presence:
+  score: 9
+  evidence: ["Google DeepMind: The Podcast 2026-06", "20VC and Huge Conversations 2026-04", "regular X posts on Gemini/Genie launches"]
+  checked: 2026-11-29
+identity: {confidence: high, resolved_via: websearch}
+found_via: websearch
+evidence_url: https://fortune.com/2026/08/05/demis-hassabis-steps-down-google-deepmind-ai-shakeup/

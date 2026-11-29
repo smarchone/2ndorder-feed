@@ -1,0 +1,24 @@
+name: Neel Nanda
+aliases: []
+lab: Google DeepMind
+role: researcher
+title: Mechanistic Interpretability Team Lead
+about: >-
+  Leads the mechanistic interpretability team at Google DeepMind; publicly steering the field toward
+  "pragmatic interpretability" that can be validated on today's models.
+focus: [mechanistic interpretability, sparse autoencoders, ai safety]
+notable:
+  - creator of TransformerLens
+  - Gemma Scope 2 (SAEs and transcoders for Gemma 3)
+  - MATS mentor; formerly at Anthropic
+x: NeelNanda5
+gh: neelnanda-io
+blog: https://www.neelnanda.io/blog?format=rss
+hosts: []
+presence:
+  score: 8
+  evidence: ["Google DeepMind: The Podcast 2026-09 (interpretability)", "pragmatic interpretability posts + FAR.ai talk", "Gemma Scope 2 release"]
+  checked: 2026-11-29
+identity: {confidence: high, resolved_via: websearch}
+found_via: websearch
+evidence_url: https://www.far.ai/events/sessions/neel-nanda-our-pivot-to-pragmatic-interpretability

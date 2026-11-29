@@ -1,0 +1,12 @@
+name: Sahil Dua
+lab: Google DeepMind
+title: Research Engineer
+found_via: 'author: Google Blog · DeepMind'
+evidence_url: https://blog.google/innovation-and-ai/technology/developers-tools/embeddinggemma-2/
+presence:
+  score: null
+  evidence:
+  - 'EmbeddingGemma 2: an open, lightweight multimodal embedding model'
+rejected:
+  'on': '2026-11-28'
+  why: 'presence 4: blog co-author only, no dated recent talks'
