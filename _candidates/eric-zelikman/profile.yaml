@@ -1,0 +1,21 @@
+name: Eric Zelikman
+aliases: []
+lab: ex-xAI
+role: researcher
+title: Co-founder & CEO, humans&
+about: Former xAI researcher (Grok 2 pretraining data, Grok 3 reasoning recipe) who founded humans&, building models centered on collaboration and memory.
+focus: [reasoning, reinforcement learning, human-ai collaboration]
+notable:
+  - STaR / Quiet-STaR reasoning papers (Stanford PhD)
+  - reasoning recipe for Grok 3 at xAI
+  - founded humans& ($480M seed)
+x: ericzelikman
+gh: ezelikman
+hosts: []
+presence:
+  score: 5
+  evidence: ["TED talk: AI should empower people, not replace them", "humans& seed round 2026"]
+  checked: 2026-12-06
+identity: {confidence: high, resolved_via: websearch}
+found_via: websearch
+evidence_url: https://www.ted.com/talks/eric_zelikman_ai_should_empower_people_not_replace_them

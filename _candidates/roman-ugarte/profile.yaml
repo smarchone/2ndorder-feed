@@ -1,0 +1,17 @@
+name: Roman Ugarte
+aliases: []
+lab: xAI
+role: pm
+about: Incubated and built Grok Bot at SpaceXAI with a small team in four weeks; previously led growth at Cursor.
+focus: [agents, product, growth]
+notable:
+  - helped incubate and ship Grok Bot
+  - led growth at Cursor
+hosts: []
+presence:
+  score: 6
+  evidence: ["Lenny's Podcast guest 2026-09 (How we built Grok Bot in a month)"]
+  checked: 2026-12-06
+identity: {confidence: medium, resolved_via: websearch}
+found_via: websearch
+evidence_url: https://www.lennysnewsletter.com/p/how-we-built-grok-bot-in-a-month

@@ -1,0 +1,21 @@
+name: Lianmin Zheng
+aliases: []
+lab: ex-xAI
+role: engineer
+title: Inference, Meta
+about: Co-creator of SGLang and LMSYS (Chatbot Arena, Vicuna); was an engineer at xAI and now works on LLM inference at Meta.
+focus: [llm serving, inference, systems]
+notable:
+  - co-creator of SGLang
+  - co-founder of LMSYS (Vicuna, Chatbot Arena)
+  - engineer at xAI
+x: lm_zheng
+gh: merrymercy
+hosts: []
+presence:
+  score: 8
+  evidence: ["SGLang & LMSYS Summit 2026 talk (2026-11)", "SGLang maintainer"]
+  checked: 2026-12-06
+identity: {confidence: high, resolved_via: websearch}
+found_via: websearch
+evidence_url: https://www.lmsys.org/blog/2026-11-17-sglang-summit-recap

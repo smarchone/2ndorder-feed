@@ -1,0 +1,9 @@
+name: Shekoofeh Azizi
+lab: Google DeepMind
+title: Senior Staff Research Scientist and Research Lead
+found_via: 'author: Google Blog · DeepMind'
+evidence_url: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/
+presence:
+  score: null
+  evidence:
+  - 'CellGemma: Predicting cell responses to help accelerate cancer research'

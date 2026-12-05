@@ -1,0 +1,15 @@
+name: Tido Carriero
+aliases: []
+lab: xAI
+role: engineer
+title: Member of Technical Staff
+about: Member of Technical Staff at SpaceXAI who came over from Cursor; talks about agentic coding and Grok Bot.
+focus: [agentic coding, agents]
+hosts: []
+presence:
+  score: 5
+  evidence: ["talk on agentic coding / Grok Bot, ~2026-09"]
+  checked: 2026-12-06
+identity: {confidence: medium, resolved_via: websearch}
+found_via: websearch
+evidence_url: https://ifann.net/video/cmtw97tyj000a8cjkhbm2659b

@@ -1,0 +1,21 @@
+name: Matt Palmer
+aliases: []
+lab: xAI
+role: engineer
+title: Developer Experience, Cursor & Grok Bot at SpaceXAI
+about: Leads developer experience for Cursor and Grok Bot at SpaceXAI after the Cursor acquisition; a technical educator who publishes demos and explainers on agent workflows.
+focus: [developer experience, agents, agentic coding]
+notable:
+  - led developer relations at Replit
+  - author of O'Reilly's Understanding ETL
+  - Grok Bot Galaxy live company-building stream, 2026-09
+x: mattyp
+yt: UCpe4azYvizhOPP22aSYnxwQ
+hosts: []
+presence:
+  score: 7
+  evidence: ["Latent Space guest 2026-12 (Deep Dive on Grok Bot 1.0)", "Grok Bot Galaxy livestream 2026-09", "AI Engineer speaker"]
+  checked: 2026-12-06
+identity: {confidence: high, resolved_via: websearch}
+found_via: 'guest: Latent Space'
+evidence_url: https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/

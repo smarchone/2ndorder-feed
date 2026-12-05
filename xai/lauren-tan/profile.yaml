@@ -1,0 +1,20 @@
+name: Lauren Tan
+aliases: [poteto]
+lab: xAI
+role: engineer
+title: Member of Technical Staff
+about: Engineer on the core Grok Bot team at SpaceXAI (xAI), building the agent teammate product and its desktop app; known for agent-first workflows and public writing on running teams of coding agents.
+focus: [agents, developer tools, agentic coding]
+notable:
+  - core engineer on Grok Bot 1.0 at SpaceXAI
+  - React Compiler core team (ex-Meta)
+  - talk "All Code Is Slop (Except Mine)" at AI Engineer Code 2026
+gh: poteto
+hosts: []
+presence:
+  score: 8
+  evidence: ["Latent Space guest 2026-12 (Deep Dive on Grok Bot 1.0)", "AI Engineer Code 2026 talk", "Grok Bot Galaxy livestream 2026-09"]
+  checked: 2026-12-06
+identity: {confidence: high, resolved_via: websearch}
+found_via: 'guest: Latent Space'
+evidence_url: https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/

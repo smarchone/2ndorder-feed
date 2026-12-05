@@ -1,6 +1,6 @@
 # People
 
-_generated 2026-12-05T22:08:36+00:00 · edit profiles, not this file_
+_generated 2026-12-05T22:26:06+00:00 · edit profiles, not this file_
 
 ## anthropic · 8
 
@@ -27,7 +27,7 @@ _generated 2026-12-05T22:08:36+00:00 · edit profiles, not this file_
 | [Koray Kavukcuoglu](deepmind/koray-kavukcuoglu/profile.yaml) | Google DeepMind | SVP, Google DeepMind; Chief AI Architect, Google | 2026-12-06 | 0 |  |
 | [Logan Kilpatrick](deepmind/logan-kilpatrick/profile.yaml) | Google DeepMind | Product Lead, Google AI Studio and Gemini API | 2026-12-06 | 0 |  |
 | [Neel Nanda](deepmind/neel-nanda/profile.yaml) | Google DeepMind | Mechanistic Interpretability Team Lead | 2026-12-06 | 5 | 2026-12-01 |
-| [Omar Sanseviero](deepmind/omar-sanseviero/profile.yaml) | Google DeepMind | Lead, AI Developer Experience | 2026-12-06 | 1 | 2026-12-01 |
+| [Omar Sanseviero](deepmind/omar-sanseviero/profile.yaml) | Google DeepMind | Lead, AI Developer Experience | 2026-12-06 | 2 | 2026-12-03 |
 | [Oriol Vinyals](deepmind/oriol-vinyals/profile.yaml) | Google DeepMind | Co-founder, Discovery Loop (ex-Gemini co-lead, Google DeepMind) | 2026-12-06 | 0 |  |
 | [Paige Bailey](deepmind/paige-bailey/profile.yaml) | Google DeepMind | Developer Experience Lead | 2026-12-06 | 1 | 2026-11-30 |
 | [Philipp Schmid](deepmind/philipp-schmid/profile.yaml) | Google DeepMind | Staff Engineer, AI Developer Experience | 2026-12-06 | 8 | 2026-12-04 |
@@ -44,12 +44,20 @@ _generated 2026-12-05T22:08:36+00:00 · edit profiles, not this file_
 | [Cat Wu](openai/cat-wu/profile.yaml) | OpenAI | Product management lead, core products (previously Head of Product, Claude Code, Anthropic) | 2026-12-06 | 0 |  |
 | [Charlie Guo](openai/charlie-guo/profile.yaml) | OpenAI | Developer Experience Engineer | 2026-12-06 | 1 | 2026-12-01 |
 | [Dominik Kundel](openai/dominik-kundel/profile.yaml) | OpenAI | Developer Experience Engineer | 2026-12-06 | 0 |  |
-| [Jerry Tworek](openai/jerry-tworek/profile.yaml) | ex-OpenAI | Founder, Core Automation (previously VP of Research, OpenAI) | 2026-12-06 | 1 | 2026-11-26 |
+| [Jerry Tworek](openai/jerry-tworek/profile.yaml) | ex-OpenAI | Founder, Core Automation (previously VP of Research, OpenAI) | 2026-12-06 | 2 | 2026-12-04 |
 | [Andrej Karpathy](openai/karpathy/profile.yaml) | ex-OpenAI | Founder, Eureka Labs | 2026-12-06 | 2 | 2026-11-26 |
 | [Liam Fedus](openai/liam-fedus/profile.yaml) | ex-OpenAI | Co-Founder, Periodic Labs (previously VP of Research, Post-Training, OpenAI) | 2026-12-06 | 0 |  |
 | [Nikunj Handa](openai/nikunj-handa/profile.yaml) | OpenAI | Head of Product, API | 2026-12-06 | 0 |  |
 | [Noam Brown](openai/noam-brown/profile.yaml) | OpenAI | Research Scientist | 2026-12-06 | 0 |  |
-| [Sébastien Bubeck](openai/sebastien-bubeck/profile.yaml) | OpenAI | Research Scientist | 2026-12-06 | 1 | 2026-11-25 |
+| [Sébastien Bubeck](openai/sebastien-bubeck/profile.yaml) | OpenAI | Research Scientist | 2026-12-06 | 2 | 2026-12-04 |
 | [Thariq Shihipar](openai/thariq-shihipar/profile.yaml) | OpenAI | engineer | 2026-12-06 | 3 | 2026-11-28 |
 
-candidates: 0 · rejected: 13
+## xai · 3
+
+| person | lab | title | last fetched | events | latest |
+|---|---|---|---|---|---|
+| [Lauren Tan](xai/lauren-tan/profile.yaml) | xAI | Member of Technical Staff | 2026-12-06 | 1 | 2026-12-04 |
+| [Lianmin Zheng](xai/lianmin-zheng/profile.yaml) | ex-xAI | Inference, Meta | 2026-12-06 | 0 |  |
+| [Matt Palmer](xai/matt-palmer/profile.yaml) | xAI | Developer Experience, Cursor & Grok Bot at SpaceXAI | 2026-12-06 | 10 | 2026-12-05 |
+
+candidates: 9 · rejected: 13
