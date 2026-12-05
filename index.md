@@ -1,6 +1,6 @@
 # People
 
-_generated 2026-12-05T21:59:55+00:00 · edit profiles, not this file_
+_generated 2026-12-05T22:04:41+00:00 · edit profiles, not this file_
 
 ## anthropic · 8
 
