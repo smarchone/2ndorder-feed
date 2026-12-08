@@ -1,0 +1,17 @@
+name: Harsh Mehta
+aliases: []
+lab: ex-Anthropic
+role: researcher
+title: Co-founder and CTO, Mirendil
+about: Senior research scientist at Anthropic (after Google) who co-founded Mirendil to build self-improving AI R&D systems.
+focus: [self-improving ai, ai for research]
+notable:
+  - co-founded Mirendil ($200M seed at $1B)
+hosts: []
+presence:
+  score: 5
+  evidence: ["Mirendil launch coverage 2026-06", "a16z podcast on Mirendil (role on episode unconfirmed)"]
+  checked: 2026-12-07
+identity: {confidence: medium, resolved_via: websearch}
+found_via: websearch:alumni
+evidence_url: https://thenextweb.com/news/mirendil-200m-seed-ai-research

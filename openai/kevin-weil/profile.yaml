@@ -1,0 +1,19 @@
+name: Kevin Weil
+aliases: []
+lab: ex-OpenAI
+role: pm
+title: Founder and CEO, Warp Sciences
+about: Former OpenAI chief product officer who led OpenAI for Science; left 2026-04 and launched Warp Sciences, applying AI and robotic labs to develop medicines faster.
+focus: [ai for science, drug discovery, robotic labs, product]
+notable:
+  - chief product officer at OpenAI, then led OpenAI for Science
+  - founded Warp Sciences ($215M Series A led by Lightspeed, 2026-10)
+x: kevinweil
+hosts: []
+presence:
+  score: 7
+  evidence: ["a16z podcast: AI is crossing the frontier of human knowledge, 2026-06", "Warp Sciences launch, 2026-10"]
+  checked: 2026-12-07
+identity: {confidence: high, resolved_via: websearch}
+found_via: websearch:alumni
+evidence_url: https://a16z.com/podcast/ai-is-crossing-the-frontier-of-human-knowledge-kevin-weil/

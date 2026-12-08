@@ -1,0 +1,18 @@
+name: Andrew Dai
+aliases: []
+lab: ex-DeepMind
+role: researcher
+title: Co-founder and CEO, Elorian
+about: Spent 12-14 years at Google and Google DeepMind on language and multimodal models; now runs Elorian, a visual reasoning lab.
+focus: [multimodal, visual reasoning]
+notable:
+  - long-time Google Brain / DeepMind researcher
+  - founded Elorian ($55M at $300M, 2026-04; Jeff Dean and NVIDIA participated)
+hosts: []
+presence:
+  score: 5
+  evidence: ["Elorian launch, 2026-04 (Bloomberg)", "funding coverage, 2026-07"]
+  checked: 2026-12-07
+identity: {confidence: medium, resolved_via: websearch}
+found_via: websearch:alumni
+evidence_url: https://www.bloomberg.com/news/articles/2026-04-09/ex-google-deepmind-researchers-debut-startup-called-elorian-focused-on-visual-ai

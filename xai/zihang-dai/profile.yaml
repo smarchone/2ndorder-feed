@@ -1,0 +1,19 @@
+name: Zihang Dai
+aliases: []
+lab: ex-xAI
+role: researcher
+title: Co-founder, Epochal
+about: xAI founding team member (Transformer-XL, XLNet author) who co-founded Epochal, building forecasting agents trained against a point-in-time web archive.
+focus: [forecasting agents, language modeling]
+notable:
+  - xAI founding team; lead author of Transformer-XL, co-author of XLNet (Google Brain)
+  - co-founded Epochal (2026-11)
+gh: zihangdai
+hosts: []
+presence:
+  score: 5
+  evidence: ["Epochal / Time Portal launch, 2026-11-24"]
+  checked: 2026-12-07
+identity: {confidence: high, resolved_via: websearch}
+found_via: websearch:alumni
+evidence_url: https://www.vktr.com/ai-market/former-xai-cofounders-launch-epochal-a-time-portal-for-ai-forecasting-agents/

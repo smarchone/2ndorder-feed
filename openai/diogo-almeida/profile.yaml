@@ -1,0 +1,27 @@
+name: Diogo Almeida
+aliases: []
+lab: ex-OpenAI
+role: researcher
+title: Co-founder and CEO, TypeSafe AI
+about: >-
+  Former OpenAI researcher (~4.5 years, RLHF / instruction following) now running TypeSafe AI,
+  which ships Jev, a non-LLM model that returns decisions for no-human-in-the-loop automation.
+  Argues RLHF-style assistants were a "detour" away from real automation.
+focus: [rlhf, automation, decision models, synthetic data]
+notable:
+  - co-author of the InstructGPT paper and the GPT-4 Technical Report
+  - named contributor in ChatGPT launch acknowledgments
+  - co-founded TypeSafe AI ($40M seed led by DCVC, out of stealth 2026-09); built Jev
+  - previously at Google Brain (learned-optimizers research)
+hosts: []
+presence:
+  score: 7
+  evidence:
+    - "AI Engineer World's Fair 2026 talk: What's next after RLHF"
+    - "AI Council 2026 talk on TypeSafe AI"
+    - "Latent Space podcast episode on Jev"
+    - "TypeSafe stealth launch coverage, 2026-09 (TechCrunch, HPCwire)"
+  checked: 2026-12-07
+identity: {confidence: medium, resolved_via: websearch}
+found_via: manual
+evidence_url: https://www.ai.engineer/speakers/diogo-almeida

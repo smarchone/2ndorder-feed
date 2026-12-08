@@ -1,0 +1,20 @@
+name: John Schulman
+aliases: [joschu]
+lab: ex-OpenAI
+role: researcher
+title: Co-founder and Chief Scientist, Thinking Machines Lab
+about: OpenAI co-founder who led RL and post-training (PPO, ChatGPT RLHF); now chief scientist at Thinking Machines, talking publicly about RL scaling and recursive self-improvement.
+focus: [reinforcement learning, post-training, alignment, self-improvement]
+notable:
+  - OpenAI co-founder; inventor of PPO and TRPO
+  - led post-training / RLHF behind ChatGPT
+  - co-founded Thinking Machines Lab (Tinker)
+x: johnschulman2
+hosts: []
+presence:
+  score: 7
+  evidence: ["Dwarkesh Podcast with Beren Millidge and Charlie O'Neill, 2026-09-11", "Cursor podcast on Tinker, 2025-12"]
+  checked: 2026-12-07
+identity: {confidence: high, resolved_via: websearch}
+found_via: websearch:alumni
+evidence_url: https://dwarkesh.com/p/john-beren-charlie

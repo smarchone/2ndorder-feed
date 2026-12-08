@@ -11,7 +11,8 @@ hosts: []
 presence:
   score: 6
   evidence: ["Lenny's Podcast guest 2026-09 (How we built Grok Bot in a month)"]
-  checked: 2026-12-06
-identity: {confidence: medium, resolved_via: websearch}
+  checked: 2026-12-07
+x: romanugarte_
+identity: {confidence: high, resolved_via: websearch}
 found_via: websearch
 evidence_url: https://www.lennysnewsletter.com/p/how-we-built-grok-bot-in-a-month

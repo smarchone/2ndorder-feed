@@ -1,0 +1,20 @@
+name: Igor Babuschkin
+aliases: [ibab]
+lab: ex-xAI
+role: researcher
+title: Co-founder and CEO, River AI
+about: xAI co-founder (after DeepMind and OpenAI) who left to found River AI, which helps companies build their own fine-tuned open-weight models; outspoken skeptic of centralized labs.
+focus: [open-weight models, fine-tuning, personal ai]
+notable:
+  - xAI co-founder; built Grok
+  - researcher at DeepMind and OpenAI
+  - founded River AI ($1.1B, General Catalyst + AMP, 2026)
+x: ibab
+hosts: []
+presence:
+  score: 8
+  evidence: ["Unsupervised Learning podcast, 2026-07-31", "TBPN, 2026-08-13", "General Catalyst conversation, 2026-08-11"]
+  checked: 2026-12-07
+identity: {confidence: high, resolved_via: websearch}
+found_via: websearch:alumni
+evidence_url: https://www.generalcatalyst.com/stories/own-your-ai-experience

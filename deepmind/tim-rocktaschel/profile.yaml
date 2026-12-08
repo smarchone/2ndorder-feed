@@ -1,0 +1,18 @@
+name: Tim Rocktäschel
+aliases: [Tim Rocktaschel]
+lab: ex-DeepMind
+role: researcher
+title: Co-founder, Recursive Superintelligence
+about: Led open-endedness research at Google DeepMind and is a UCL professor; co-founded Recursive Superintelligence to build recursively self-improving AI, which says its autoresearch system already found real kernel bugs.
+focus: [open-endedness, self-improving ai, automated research]
+notable:
+  - open-endedness lead at Google DeepMind; professor at UCL
+  - co-founded Recursive Superintelligence ($650M at ~$4.65B)
+hosts: []
+presence:
+  score: 7
+  evidence: ["TechCrunch-covered talk: What happens when AI starts building itself, 2026-05", "Recursive launch and first automated research system, 2026"]
+  checked: 2026-12-07
+identity: {confidence: high, resolved_via: websearch}
+found_via: websearch:alumni
+evidence_url: https://techcrunch.com/2026/05/14/what-happens-when-ai-starts-building-itself/

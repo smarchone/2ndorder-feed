@@ -1,0 +1,19 @@
+name: Bob McGrew
+aliases: []
+lab: ex-OpenAI
+role: manager
+title: CEO, Arda
+about: OpenAI's former chief research officer, now building Arda, AI for manufacturing engineering ("Cursor for manufacturing engineers"); argues superintelligence needs physical-world change.
+focus: [manufacturing, agents, agi timelines, research leadership]
+notable:
+  - chief research officer at OpenAI
+  - early Palantir executive
+  - founded Arda (Series A at $1.5B, 2026-10)
+hosts: []
+presence:
+  score: 7
+  evidence: ["No Priors guest, late 2026", "Possible podcast, 2026-03", "Lightcone: The FDE Playbook for AI Startups"]
+  checked: 2026-12-07
+identity: {confidence: high, resolved_via: websearch}
+found_via: websearch:alumni
+evidence_url: https://www.cnbc.com/2026/10/20/ex-openai-executive-builds-1point5-billion-ai-manufacturing-startup-arda.html

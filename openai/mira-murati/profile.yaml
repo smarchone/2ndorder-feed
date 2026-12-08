@@ -1,0 +1,20 @@
+name: Mira Murati
+aliases: []
+lab: ex-OpenAI
+role: manager
+title: Founder and CEO, Thinking Machines Lab
+about: Former OpenAI CTO who now runs Thinking Machines Lab; shipped the Tinker fine-tuning API and Inkling, an open-weight multimodal foundation model (2026-07).
+focus: [open-weight models, fine-tuning, multimodal]
+notable:
+  - CTO of OpenAI (ChatGPT, GPT-4, DALL·E era)
+  - founded Thinking Machines Lab ($2B seed)
+  - launched Tinker (2025-10) and Inkling, trained from scratch with open weights (2026-07)
+x: miramurati
+hosts: []
+presence:
+  score: 6
+  evidence: ["Inkling launch posts on X, 2026-07", "Thinking Machines coverage 2026 (Fortune, Decrypt)"]
+  checked: 2026-12-07
+identity: {confidence: high, resolved_via: websearch}
+found_via: websearch:alumni
+evidence_url: https://fortune.com/2026/07/15/what-is-mira-murati-thinking-machines-first-ai-model-inkling/
